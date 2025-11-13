@@ -1,0 +1,8 @@
+azure:
+  tenant-id: "<tenant-id>"
+  client-id: "<client-id>"
+  client-secret: "<client-secret>"
+  subscription-id: "<subscription-id>"
+  resource-group: "<resource-group>"
+  base-url: "https://management.azure.com"
+  api-version: "2023-09-01"

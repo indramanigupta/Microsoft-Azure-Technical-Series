@@ -1,0 +1,14 @@
+/target
+/.idea
+/.vscode
+/.classpath
+/.project
+/.settings
+*.iml
+*.log
+*.class
+*.jar
+*.war
+.env
+secrets.*
+application-*.yml
